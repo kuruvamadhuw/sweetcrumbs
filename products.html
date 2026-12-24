@@ -1,0 +1,663 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Products | Sweet Crumbs</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="common.css">
+
+    <!-- Products CSS -->
+    <link rel="stylesheet" href="products.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <a href="home.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-bread-slice"></i>
+                </div>
+
+                <div class="logo-text">
+                    Sweet Crumbs
+                    <small>BAKERY & CAKE SHOP</small>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+
+            <div class="header-actions">
+
+                <button class="icon-btn" id="themeBtn"
+                        title="Dark Mode" aria-label="Toggle dark mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <button class="icon-btn" id="rtlBtn"
+                        title="RTL Mode" aria-label="Toggle RTL layout">
+                    <i class="fas fa-arrows-left-right"></i>
+                </button>
+
+                <a href="order.html" class="order-btn">
+                    Order Now
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- SECTION 1: HERO -->
+
+        <section class="products-hero">
+
+            <div class="products-hero-content">
+
+                <span class="section-tag">OUR FRESH COLLECTION</span>
+
+                <h1>Delicious Treats Made With Love</h1>
+
+                <p>
+                    Discover our freshly baked cakes, pastries, cookies
+                    and breads made with quality ingredients.
+                </p>
+
+                <a href="#all-products" class="product-btn">
+                    Explore Products
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 2: INTRODUCTION -->
+
+        <section class="products-intro section-padding">
+
+            <div class="products-intro-image">
+
+                <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85"
+                     alt="Freshly baked bakery products">
+
+            </div>
+
+            <div class="products-intro-content">
+
+                <span class="section-tag">BAKED WITH CARE</span>
+
+                <h2>Freshness You Can Taste</h2>
+
+                <p>
+                    At Sweet Crumbs, every product is prepared with care,
+                    fresh ingredients and a passion for baking.
+                    From celebration cakes to everyday snacks,
+                    we bring delicious moments to your table.
+                </p>
+
+                <p>
+                    Explore our collection and find your favourite
+                    bakery treats for every occasion.
+                </p>
+
+                <a href="#all-products" class="product-btn">
+                    View Our Collection
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 3: PRODUCT CATEGORIES -->
+
+        <section class="product-categories section-padding">
+
+            <div class="section-heading">
+
+                <span class="section-tag">EXPLORE OUR MENU</span>
+
+                <h2>Our Product Categories</h2>
+
+                <p>Something delicious for every taste and occasion.</p>
+
+            </div>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85"
+                         alt="Birthday cake">
+
+                    <div class="category-info">
+
+                        <h3>Celebration Cakes</h3>
+
+                        <p>Make every celebration sweeter.</p>
+
+                        <a href="#all-products">
+                            Explore <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=85"
+                         alt="Delicious pastries">
+
+                    <div class="category-info">
+
+                        <h3>Pastries</h3>
+
+                        <p>Soft, creamy and delicious treats.</p>
+
+                        <a href="#all-products">
+                            Explore <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85"
+                         alt="Fresh cookies">
+
+                    <div class="category-info">
+
+                        <h3>Cookies</h3>
+
+                        <p>Crunchy bites for happy moments.</p>
+
+                        <a href="#all-products">
+                            Explore <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="category-card">
+
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85"
+                         alt="Fresh bread">
+
+                    <div class="category-info">
+
+                        <h3>Fresh Breads</h3>
+
+                        <p>Warm and freshly baked every day.</p>
+
+                        <a href="#all-products">
+                            Explore <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 4: ALL PRODUCTS -->
+
+        <section class="all-products section-padding" id="all-products">
+
+            <div class="section-heading">
+
+                <span class="section-tag">CUSTOMER FAVOURITES</span>
+
+                <h2>Our Best-Selling Products</h2>
+
+                <p>Freshly prepared favourites you'll love.</p>
+
+            </div>
+
+            <div class="product-grid">
+
+                <!-- PRODUCT 1: CHOCOLATE CAKE -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85"
+                             alt="Chocolate birthday cake">
+
+                        <span class="product-label">Popular</span>
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Chocolate Cake</h3>
+
+                        <p>Rich chocolate flavour with creamy layers.</p>
+
+                        <div class="product-bottom">
+
+                            <span class="price">₹550</span>
+
+                            <a href="order.html?product=Chocolate%20Cake"
+                               class="buy-btn">
+                                Order Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PRODUCT 2: FRESH CREAM PASTRY -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=85"
+                             alt="Fresh cream pastry">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Fresh Cream Pastry</h3>
+
+                        <p>Soft pastry with delicious fresh cream.</p>
+
+                        <div class="product-bottom">
+
+                            <span class="price">₹90</span>
+
+                            <a href="order.html?product=Fresh%20Cream%20Pastry"
+                               class="buy-btn">
+                                Order Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PRODUCT 3: CHOCOLATE COOKIES -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=700&q=85"
+                             alt="Chocolate chip cookies">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Chocolate Cookies</h3>
+
+                        <p>Crunchy cookies with chocolate chips.</p>
+
+                        <div class="product-bottom">
+
+                            <span class="price">₹150</span>
+
+                            <a href="order.html?product=Chocolate%20Cookies"
+                               class="buy-btn">
+                                Order Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PRODUCT 4: FRESH BREAD -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85"
+                             alt="Fresh baked bread">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Fresh Bread</h3>
+
+                        <p>Soft and tasty bread baked fresh daily.</p>
+
+                        <div class="product-bottom">
+
+                            <span class="price">₹60</span>
+
+                            <a href="order.html?product=Fresh%20Bread"
+                               class="buy-btn">
+                                Order Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PRODUCT 5: CHOCOLATE CUPCAKES -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=700&q=85"
+                             alt="Chocolate cupcakes">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Chocolate Cupcakes</h3>
+
+                        <p>Soft cupcakes topped with creamy frosting.</p>
+
+                        <div class="product-bottom">
+
+                            <span class="price">₹75</span>
+
+                            <a href="order.html?product=Chocolate%20Cupcakes"
+                               class="buy-btn">
+                                Order Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PRODUCT 6: SWEET DOUGHNUTS -->
+
+                <div class="product-card">
+
+                    <div class="product-image">
+
+                        <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=85"
+                             alt="Fresh doughnuts">
+
+                    </div>
+
+                    <div class="product-info">
+
+                        <h3>Sweet Doughnuts</h3>
+
+                        <p>Delightful doughnuts for your sweet cravings.</p>
+
+                        <div class="product-bottom">
+
+                            <span class="price">₹80</span>
+
+                            <a href="order.html?product=Sweet%20Doughnuts"
+                               class="buy-btn">
+                                Order Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 5: WHY CHOOSE US -->
+
+        <section class="product-benefits section-padding">
+
+            <div class="section-heading">
+
+                <span class="section-tag">THE SWEET CRUMBS PROMISE</span>
+
+                <h2>Why Choose Our Bakery?</h2>
+
+                <p>We make every bite special with quality and care.</p>
+
+            </div>
+
+            <div class="benefits-grid">
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <i class="fas fa-wheat-awn"></i>
+                    </div>
+
+                    <h3>Quality Ingredients</h3>
+
+                    <p>We choose quality ingredients for delicious results.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+
+                    <h3>Freshly Baked</h3>
+
+                    <p>Our bakery treats are prepared fresh with care.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+
+                    <h3>Made With Love</h3>
+
+                    <p>Every product is created with passion and attention.</p>
+
+                </div>
+
+                <div class="benefit-card">
+
+                    <div class="benefit-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+
+                    <h3>Perfect For Every Occasion</h3>
+
+                    <p>Sweet treats for birthdays, parties and family time.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SECTION 6: CTA -->
+
+        <section class="products-cta">
+
+            <div class="products-cta-content">
+
+                <span class="section-tag">MAKE YOUR DAY SWEETER</span>
+
+                <h2>Ready To Taste Something Delicious?</h2>
+
+                <p>
+                    Choose your favourite treats and make your special
+                    moments even sweeter with Sweet Crumbs.
+                </p>
+
+                <a href="order.html" class="product-btn">
+                    Order Your Treats
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <div class="footer-logo">
+
+                    <div class="logo-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+
+                    <div class="logo-text">
+                        Sweet Crumbs
+                        <small>BAKERY & CAKE SHOP</small>
+                    </div>
+
+                </div>
+
+                <p>
+                    Sweet Crumbs brings happiness to every occasion
+                    with freshly baked cakes, pastries and delicious
+                    bakery products made with love.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contacts.html">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Our Products</h3>
+
+                <ul>
+                    <li><a href="#all-products">Birthday Cakes</a></li>
+                    <li><a href="#all-products">Pastries</a></li>
+                    <li><a href="#all-products">Cookies</a></li>
+                    <li><a href="#all-products">Fresh Breads</a></li>
+                    <li><a href="#all-products">Cupcakes</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-box">
+
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <p>Anantapur, Andhra Pradesh, India</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>sweetcrumbs@example.com</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Mon - Sat: 9 AM - 8 PM</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Sunday: 10 AM - 6 PM</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p class="copyright">
+                © 2026 Sweet Crumbs. All Rights Reserved.
+            </p>
+
+            <div class="footer-bottom-links">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="common.js"></script>
+    <script src="products.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Creative Cupcake Decorating Ideas | Sweet Crumbs</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="article.css">
+
+    <style>
+        /* =====================================
+           ARTICLE SECTION LEFT CONTENT RIGHT IMAGE
+        ===================================== */
+
+        .article-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            padding: 25px;
+            margin-bottom: 25px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .section-content {
+            flex: 1;
+            width: 52%;
+            min-width: 0;
+        }
+
+        .section-content h2 {
+            margin-bottom: 15px;
+        }
+
+        .section-content p {
+            line-height: 1.8;
+        }
+
+        .section-image {
+            width: 45%;
+            height: 260px;
+            flex-shrink: 0;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .section-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .section-image img:hover {
+            transform: scale(1.05);
+        }
+
+        /* DARK MODE */
+
+        body.dark-mode .article-section {
+            background: #30251f;
+        }
+
+        body.dark-mode .section-content h2 {
+            color: #e8a77f;
+        }
+
+        body.dark-mode .section-content p {
+            color: #eee0d5;
+        }
+
+        /* TABLET VIEW */
+
+        @media (max-width: 768px) {
+
+            .article-section {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .section-content {
+                width: 100%;
+            }
+
+            .section-image {
+                width: 100%;
+                height: 250px;
+            }
+
+        }
+
+        /* MOBILE VIEW */
+
+        @media (max-width: 480px) {
+
+            .article-section {
+                padding: 18px;
+                gap: 20px;
+            }
+
+            .section-image {
+                height: 210px;
+            }
+
+            .section-content h2 {
+                font-size: 20px;
+            }
+
+            .section-content p {
+                font-size: 14px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <a href="home.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-bread-slice"></i>
+                </div>
+
+                <div class="logo-text">
+                    Sweet Crumbs
+                    <small>BAKERY & CAKE SHOP</small>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="blogs.html" class="active">Blogs</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+
+            <div class="header-actions">
+
+                <button class="icon-btn" id="themeBtn"
+                title="Dark Mode" aria-label="Toggle dark mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <button class="icon-btn" id="rtlBtn"
+                title="RTL Mode" aria-label="Toggle RTL layout">
+                    <i class="fas fa-arrows-left-right"></i>
+                </button>
+
+                <a href="contacts.html" class="order-btn">
+                    Order Now
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- ARTICLE CONTENT -->
+    <main class="article-page">
+
+        <div class="article-hero">
+            <div class="article-hero-content">
+
+                <span class="article-tag">DESSERT IDEAS</span>
+
+                <h1>Creative Cupcake Decorating Ideas</h1>
+
+                <p>
+                    Get inspired by simple decorating ideas
+                    for beautiful and tasty cupcakes.
+                </p>
+
+            </div>
+        </div>
+
+
+        <div class="article-wrap">
+
+            <img class="article-feature-image"
+            src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=1200&q=85"
+            alt="Beautiful cupcakes">
+
+            <p class="article-intro">
+                Cupcakes are fun to decorate because each one
+                can have its own design. With simple toppings
+                and creativity, you can create treats for
+                parties and celebrations.
+            </p>
+
+
+            <!-- SECTION 1 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>1. Start With Smooth Frosting</h2>
+
+                    <p>
+                        Allow cupcakes to cool completely before
+                        decorating. Spread frosting with a small
+                        spatula or use a piping bag to create
+                        attractive swirls and patterns.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=85"
+                    alt="Cupcakes with smooth frosting">
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 2 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>2. Use Colourful Sprinkles</h2>
+
+                    <p>
+                        Sprinkles add colour and a playful finish.
+                        Choose colours that suit your celebration
+                        and add them while the frosting is still soft.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1576618148400-f54bed99fcfd?auto=format&fit=crop&w=900&q=85"
+                    alt="Colourful decorated cupcakes">
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 3 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>3. Add Fresh Fruits</h2>
+
+                    <p>
+                        Small pieces of strawberry, blueberry or
+                        other suitable fruit can add colour and
+                        freshness. Add fruit shortly before serving.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=85"
+                    alt="Fresh fruit dessert decoration">
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 4 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>4. Try Chocolate Decorations</h2>
+
+                    <p>
+                        Chocolate curls, chips or small chocolate
+                        decorations can make cupcakes look special.
+                        Choose decorations that complement the flavour.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85"
+                    alt="Chocolate dessert decorations">
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 5 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>5. Match A Celebration Theme</h2>
+
+                    <p>
+                        Choose a small colour combination and repeat
+                        it across the cupcakes. For birthdays and
+                        special events, matching decorations create
+                        a beautiful display.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=900&q=85"
+                    alt="Celebration cake and dessert display">
+                </div>
+
+            </section>
+
+
+            <!-- TIP -->
+            <div class="article-tip">
+
+                <h3>
+                    <i class="fas fa-lightbulb"></i>
+                    Sweet Crumbs Tip
+                </h3>
+
+                <p>
+                    Decorate only after the cupcakes have cooled
+                    completely, so the frosting keeps its shape.
+                </p>
+
+            </div>
+
+
+            <!-- CONCLUSION -->
+            <div class="article-conclusion">
+
+                <h2>Make Every Cupcake Special!</h2>
+
+                <p>
+                    Try your favourite decorating ideas and
+                    create beautiful cupcakes for your celebrations.
+                </p>
+
+                <a href="blogs.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Blogs
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <div class="footer-logo">
+
+                    <div class="logo-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+
+                    <div class="logo-text">
+                        Sweet Crumbs
+                        <small>BAKERY & CAKE SHOP</small>
+                    </div>
+
+                </div>
+
+                <p>
+                    Sweet Crumbs brings happiness to every occasion
+                    with freshly baked cakes, pastries and delicious
+                    bakery products made with love.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contacts.html">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Our Products</h3>
+
+                <ul>
+                    <li><a href="products.html">Birthday Cakes</a></li>
+                    <li><a href="products.html">Pastries</a></li>
+                    <li><a href="products.html">Cookies</a></li>
+                    <li><a href="products.html">Fresh Breads</a></li>
+                    <li><a href="products.html">Cupcakes</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <p>Anantapur, Andhra Pradesh, India</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>sweetcrumbs@example.com</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Mon - Sat: 9 AM - 8 PM</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Sunday: 10 AM - 6 PM</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p class="copyright">
+                © 2026 Sweet Crumbs. All Rights Reserved.
+            </p>
+
+            <div class="footer-bottom-links">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="common.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Delicious Guide To Doughnuts | Sweet Crumbs</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="article.css">
+
+    <style>
+        /* =====================================
+           ARTICLE SECTION LEFT CONTENT RIGHT IMAGE
+        ===================================== */
+
+        .article-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            padding: 25px;
+            margin-bottom: 25px;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .section-content {
+            flex: 1;
+            width: 52%;
+            min-width: 0;
+        }
+
+        .section-content h2 {
+            margin-bottom: 15px;
+        }
+
+        .section-content p {
+            line-height: 1.8;
+        }
+
+        .section-image {
+            width: 45%;
+            height: 260px;
+            flex-shrink: 0;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .section-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .section-image img:hover {
+            transform: scale(1.05);
+        }
+
+        /* DARK MODE */
+
+        body.dark-mode .article-section {
+            background: #30251f;
+        }
+
+        body.dark-mode .section-content h2 {
+            color: #e8a77f;
+        }
+
+        body.dark-mode .section-content p {
+            color: #eee0d5;
+        }
+
+        /* TABLET VIEW */
+
+        @media (max-width: 768px) {
+
+            .article-section {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .section-content {
+                width: 100%;
+            }
+
+            .section-image {
+                width: 100%;
+                height: 250px;
+            }
+
+        }
+
+        /* MOBILE VIEW */
+
+        @media (max-width: 480px) {
+
+            .article-section {
+                padding: 18px;
+                gap: 20px;
+            }
+
+            .section-image {
+                height: 210px;
+            }
+
+            .section-content h2 {
+                font-size: 20px;
+            }
+
+            .section-content p {
+                font-size: 14px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <a href="home.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-bread-slice"></i>
+                </div>
+
+                <div class="logo-text">
+                    Sweet Crumbs
+                    <small>BAKERY & CAKE SHOP</small>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="blogs.html" class="active">Blogs</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+
+            <div class="header-actions">
+
+                <button class="icon-btn" id="themeBtn"
+                title="Dark Mode" aria-label="Toggle dark mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <button class="icon-btn" id="rtlBtn"
+                title="RTL Mode" aria-label="Toggle RTL layout">
+                    <i class="fas fa-arrows-left-right"></i>
+                </button>
+
+                <a href="contacts.html" class="order-btn">
+                    Order Now
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- ARTICLE CONTENT -->
+    <main class="article-page">
+
+        <div class="article-hero">
+            <div class="article-hero-content">
+
+                <span class="article-tag">SWEET TREATS</span>
+
+                <h1>A Delicious Guide To Doughnuts</h1>
+
+                <p>
+                    Discover different doughnut styles,
+                    flavours and fun ways to enjoy these treats.
+                </p>
+
+            </div>
+        </div>
+
+
+        <div class="article-wrap">
+
+            <img class="article-feature-image"
+            src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=1200&q=85"
+            alt="Fresh doughnuts">
+
+            <p class="article-intro">
+                Doughnuts come in many shapes, flavours and
+                finishes. From simple sugar-coated favourites
+                to chocolate-topped treats, there is a style
+                for many different tastes.
+            </p>
+
+
+            <!-- SECTION 1 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>1. Explore Different Styles</h2>
+
+                    <p>
+                        Doughnuts may be ring-shaped, filled or
+                        made in small bite-sized pieces. Each style
+                        offers a different way to enjoy this
+                        popular bakery treat.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85"
+                    alt="Different styles of doughnuts">
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 2 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>2. Discover Popular Flavours</h2>
+
+                    <p>
+                        Classic choices include sugar, cinnamon,
+                        chocolate and vanilla. Fruit-inspired fillings
+                        and glazes offer more variety for anyone
+                        who enjoys trying new flavours.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1551106652-a5bcf4b29ab6?auto=format&fit=crop&w=900&q=85"
+                    alt="Assorted doughnut flavours">
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 3 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>3. Enjoy Interesting Toppings</h2>
+
+                    <p>
+                        A glaze, a light dusting of sugar or a few
+                        colourful sprinkles can add an appealing
+                        finish. Choose toppings that complement
+                        the doughnut's flavour.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1527515545081-5db817172677?auto=format&fit=crop&w=900&q=85"
+                    alt="Doughnuts with colourful toppings">
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 4 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>4. Pair With Your Favourite Drink</h2>
+
+                    <p>
+                        Doughnuts can be enjoyed with milk, tea
+                        or coffee. Pick a drink you like and enjoy
+                        the combination as an occasional sweet snack.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=85"
+                    alt="Coffee served with a sweet treat">
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 5 -->
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>5. Keep Them Fresh</h2>
+
+                    <p>
+                        Store doughnuts according to the bakery's
+                        instructions, using a clean covered container
+                        when appropriate. Filled varieties may need
+                        refrigeration, so check the storage guidance.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=900&q=85"
+                    alt="Fresh doughnuts ready to serve">
+                </div>
+
+            </section>
+
+
+            <!-- TIP -->
+            <div class="article-tip">
+
+                <h3>
+                    <i class="fas fa-lightbulb"></i>
+                    Sweet Crumbs Tip
+                </h3>
+
+                <p>
+                    If you are serving several varieties,
+                    arrange them by flavour so everyone can
+                    choose easily.
+                </p>
+
+            </div>
+
+
+            <!-- CONCLUSION -->
+            <div class="article-conclusion">
+
+                <h2>Enjoy Every Sweet Doughnut!</h2>
+
+                <p>
+                    Explore different flavours and enjoy
+                    your favourite doughnut treats.
+                </p>
+
+                <a href="blogs.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Blogs
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <div class="footer-logo">
+
+                    <div class="logo-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+
+                    <div class="logo-text">
+                        Sweet Crumbs
+                        <small>BAKERY & CAKE SHOP</small>
+                    </div>
+
+                </div>
+
+                <p>
+                    Sweet Crumbs brings happiness to every occasion
+                    with freshly baked cakes, pastries and delicious
+                    bakery products made with love.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contacts.html">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Our Products</h3>
+
+                <ul>
+                    <li><a href="products.html">Birthday Cakes</a></li>
+                    <li><a href="products.html">Pastries</a></li>
+                    <li><a href="products.html">Cookies</a></li>
+                    <li><a href="products.html">Fresh Breads</a></li>
+                    <li><a href="products.html">Cupcakes</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <p>Anantapur, Andhra Pradesh, India</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>sweetcrumbs@example.com</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Mon - Sat: 9 AM - 8 PM</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Sunday: 10 AM - 6 PM</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p class="copyright">
+                © 2026 Sweet Crumbs. All Rights Reserved.
+            </p>
+
+            <div class="footer-bottom-links">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="common.js"></script>
+
+</body>
+</html>

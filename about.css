@@ -1,0 +1,625 @@
+
+/* =====================================
+   ABOUT PAGE - GLOBAL
+===================================== */
+
+.section-padding {
+    padding: 80px 7%;
+}
+
+.about-tag {
+    color: #a85f38;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.about-heading h2 {
+    color: #49352b;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.about-heading p {
+    color: #806b5e;
+    line-height: 1.7;
+}
+
+/* =====================================
+   SECTION 1 - HERO
+===================================== */
+
+.about-hero {
+    min-height: 430px;
+    padding: 80px 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+
+    background:
+    linear-gradient(rgba(40,24,16,0.65),rgba(40,24,16,0.65)),
+    url("https://images.unsplash.com/photo-1555507036-ab1f4038808a")
+    center/cover no-repeat;
+}
+
+.about-hero-content {
+    max-width: 750px;
+}
+
+.about-hero-content span {
+    color: #f0bd8e;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.about-hero-content h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.about-hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.about-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #a85f38;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: #794126;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   SECTION 2 - OUR STORY
+===================================== */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.story-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.story-content h2 {
+    color: #49352b;
+    font-size: 38px;
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.story-content p {
+    color: #806b5e;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+/* =====================================
+   SECTION 3 - MISSION & VISION
+===================================== */
+
+.mission-section {
+    background: #f5e9dd;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.mission-card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(73,53,43,0.07);
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-7px);
+}
+
+.mission-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background: #f5e9dd;
+    color: #a85f38;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+}
+
+.mission-card h3 {
+    color: #49352b;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    color: #806b5e;
+    line-height: 1.8;
+}
+
+/* =====================================
+   SECTION 4 - OUR VALUES
+===================================== */
+
+.values-section {
+    background: #fffaf5;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.value-card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(73,53,43,0.08);
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-7px);
+}
+
+.value-card i {
+    font-size: 35px;
+    color: #a85f38;
+    margin-bottom: 20px;
+}
+
+.value-card h3 {
+    color: #49352b;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    color: #806b5e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* =====================================
+   SECTION 5 - GALLERY
+===================================== */
+
+.gallery-section {
+    background: #f5e9dd;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    height: 260px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+/* =====================================
+   SECTION 6 - CTA
+===================================== */
+
+.about-cta {
+    padding: 100px 7%;
+    text-align: center;
+    color: white;
+
+    background:
+    linear-gradient(rgba(40,24,16,0.75),rgba(40,24,16,0.75)),
+    url("https://images.unsplash.com/photo-1578985545062-69928b1d9587")
+    center/cover no-repeat;
+}
+
+.about-cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-cta-content > span {
+    color: #f0bd8e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-cta-content h2 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.about-cta-content p {
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+/* =====================================
+   DARK MODE - ABOUT CONTENT
+===================================== */
+
+body.dark .about-heading h2,
+body.dark .story-content h2 {
+    color: #fff5e9;
+}
+
+body.dark .about-heading p,
+body.dark .story-content p {
+    color: #ead9cb;
+}
+
+body.dark .mission-section,
+body.dark .gallery-section {
+    background: #2b201a;
+}
+
+body.dark .values-section {
+    background: #211914;
+}
+
+body.dark .mission-card,
+body.dark .value-card {
+    background: #35251d;
+}
+
+body.dark .mission-card h3,
+body.dark .value-card h3 {
+    color: #fff5e9;
+}
+
+body.dark .mission-card p,
+body.dark .value-card p {
+    color: #ead9cb;
+}
+
+body.dark .mission-icon {
+    background: #49352b;
+    color: #f0bd8e;
+}
+
+/* =====================================
+   RTL SUPPORT
+===================================== */
+
+body.rtl .story-content {
+    text-align: right;
+}
+
+body.rtl .mission-card,
+body.rtl .value-card {
+    text-align: right;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 950px) {
+
+    .about-story {
+        grid-template-columns: 1fr;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-hero-content h1 {
+        font-size: 44px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .section-padding {
+        padding: 55px 5%;
+    }
+
+    .about-hero {
+        min-height: 350px;
+        padding: 60px 5%;
+    }
+
+    .about-hero-content h1 {
+        font-size: 34px;
+    }
+
+    .about-hero-content p {
+        font-size: 15px;
+    }
+
+    .about-heading h2 {
+        font-size: 28px;
+    }
+
+    .story-image img {
+        height: 280px;
+    }
+
+    .story-content h2 {
+        font-size: 30px;
+    }
+
+    .mission-grid,
+    .values-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 240px;
+    }
+
+    .about-cta {
+        padding: 70px 5%;
+    }
+
+    .about-cta-content h2 {
+        font-size: 30px;
+    }
+}
+
+/* =====================================
+   SECTION 4 - OUR BAKERY VALUES
+   GLOWING BORDER HOVER EFFECT
+===================================== */
+
+.values-section {
+    padding: 80px 8%;
+    background: #fffaf5;
+}
+
+/* VALUES GRID */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+/* VALUE CARD */
+
+.value-card {
+    position: relative;
+    padding: 35px 25px;
+    text-align: center;
+    background: #ffffff;
+    border: 2px solid #ead8c5;
+    border-radius: 15px;
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+}
+
+/* GLOWING GOLDEN BORDER */
+
+.value-card:hover {
+    border-color: #d49a45;
+
+    box-shadow:
+        0 0 8px rgba(212, 154, 69, 0.6),
+        0 0 18px rgba(212, 154, 69, 0.4),
+        0 8px 25px rgba(73, 53, 43, 0.15);
+
+    transform: translateY(-12px);
+}
+
+/* ICON */
+
+.value-card i {
+    font-size: 42px;
+    color: #b87935;
+    margin-bottom: 20px;
+
+    transition: all 0.4s ease;
+}
+
+/* ICON HOVER */
+
+.value-card:hover i {
+    color: #e0a52e;
+    transform: scale(1.2);
+}
+
+/* CARD HEADING */
+
+.value-card h3 {
+    font-size: 21px;
+    color: #49352b;
+    margin-bottom: 15px;
+
+    transition: color 0.3s ease;
+}
+
+.value-card:hover h3 {
+    color: #b87935;
+}
+
+/* CARD PARAGRAPH */
+
+.value-card p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #76665c;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 992px) {
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .value-card {
+        padding: 30px 20px;
+    }
+
+}
+
+/* =====================================
+   SECTION 3 - OUR MISSION & VISION
+   GLOWING BORDER HOVER EFFECT
+===================================== */
+
+.mission-section {
+    padding: 80px 8%;
+    background: #fffaf5;
+}
+
+/* MISSION GRID */
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 45px;
+}
+
+/* MISSION CARD */
+
+.mission-card {
+    position: relative;
+    padding: 40px 30px;
+    text-align: center;
+    background: #ffffff;
+    border: 2px solid #ead8c5;
+    border-radius: 15px;
+    overflow: hidden;
+
+    transition: all 0.4s ease;
+}
+
+/* GOLDEN GLOWING BORDER */
+
+.mission-card:hover {
+    border-color: #d49a45;
+
+    box-shadow:
+        0 0 8px rgba(212, 154, 69, 0.6),
+        0 0 18px rgba(212, 154, 69, 0.4),
+        0 8px 25px rgba(73, 53, 43, 0.15);
+
+    transform: translateY(-12px);
+}
+
+/* MISSION ICON */
+
+.mission-icon {
+    margin-bottom: 20px;
+}
+
+.mission-icon i {
+    font-size: 45px;
+    color: #b87935;
+
+    transition: all 0.4s ease;
+}
+
+/* ICON HOVER */
+
+.mission-card:hover .mission-icon i {
+    color: #e0a52e;
+    transform: scale(1.2);
+}
+
+/* CARD HEADING */
+
+.mission-card h3 {
+    font-size: 23px;
+    color: #49352b;
+    margin-bottom: 15px;
+
+    transition: color 0.3s ease;
+}
+
+.mission-card:hover h3 {
+    color: #b87935;
+}
+
+/* CARD PARAGRAPH */
+
+.mission-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #76665c;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 576px) {
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mission-card {
+        padding: 30px 20px;
+    }
+
+}

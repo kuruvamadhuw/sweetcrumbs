@@ -1,0 +1,474 @@
+
+/* =====================================
+   ORDER PAGE
+===================================== */
+
+.order-page {
+    width: 100%;
+    background: #fffaf5;
+    color: #49352b;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.order-page * {
+    box-sizing: border-box;
+}
+
+/* =====================================
+   STICKY HEADER
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 99999;
+    background: #fff;
+}
+
+.navbar {
+    width: 100%;
+    position: relative;
+}
+
+/* =====================================
+   ORDER HERO
+===================================== */
+
+.order-hero {
+    min-height: 300px;
+    padding: 70px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(45, 27, 18, .7),
+            rgba(45, 27, 18, .7)
+        ),
+        url("https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85")
+        center/cover no-repeat;
+}
+
+.order-hero-content {
+    max-width: 800px;
+}
+
+.order-hero span {
+    color: #f4c99e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.order-hero h1 {
+    color: #fff;
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 15px 0;
+}
+
+.order-hero p {
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   ORDER CONTAINER
+===================================== */
+
+.order-container {
+    width: min(950px, 92%);
+    margin: 55px auto;
+    padding: 35px;
+
+    background: #fff;
+    border-radius: 20px;
+
+    border: 1px solid #f0dfd1;
+
+    box-shadow: 0 8px 30px rgba(73, 53, 43, .08);
+}
+
+/* =====================================
+   ORDER HEADING
+===================================== */
+
+.order-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.order-heading h2 {
+    color: #a85f38;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.order-heading p {
+    color: #806b5e;
+    line-height: 1.7;
+}
+
+/* =====================================
+   BEAUTIFUL FORM GRID BORDER
+===================================== */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+
+    padding: 28px;
+
+    background: #fffaf5;
+
+    border: 2px solid #e8cbb5;
+    border-radius: 18px;
+
+    box-shadow:
+        0 5px 18px rgba(73, 53, 43, .06),
+        inset 0 0 0 5px #fff;
+}
+
+/* =====================================
+   FORM GROUP
+===================================== */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    margin-bottom: 9px;
+    color: #49352b;
+    font-weight: 600;
+}
+
+/* INPUT FIELDS */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 1px solid #e4d2c4;
+    border-radius: 8px;
+    outline: none;
+
+    background: #fff;
+    color: #49352b;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    transition: .3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #a85f38;
+
+    box-shadow:
+        0 0 0 3px rgba(168, 95, 56, .12);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* =====================================
+   DELIVERY OPTIONS
+===================================== */
+
+.delivery-options {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.option-box {
+    flex: 1;
+    min-width: 180px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 16px;
+
+    border: 1px solid #e4d2c4;
+    border-radius: 9px;
+
+    background: #fff;
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.option-box:hover {
+    border-color: #a85f38;
+    background: #fff4e9;
+}
+
+.option-box input {
+    width: auto;
+    accent-color: #a85f38;
+}
+
+.option-box i {
+    color: #a85f38;
+}
+
+/* =====================================
+   PLACE ORDER BUTTON
+===================================== */
+
+.place-order-btn {
+    width: 100%;
+    margin-top: 28px;
+    padding: 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #a85f38;
+    color: #fff;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.place-order-btn:hover {
+    background: #49352b;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   ORDER MESSAGE
+===================================== */
+
+.order-message {
+    margin-top: 18px;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+.order-message.success {
+    color: #267344;
+}
+
+.order-message.error {
+    color: #c0392b;
+}
+
+/* =====================================
+   DARK MODE
+===================================== */
+
+body.dark .order-page {
+    background: #211a16;
+    color: #f8eee7;
+}
+
+body.dark .order-container {
+    background: #30251f;
+    border-color: #514034;
+}
+
+body.dark .order-heading p {
+    color: #d4c1b4;
+}
+
+body.dark .form-grid {
+    background: #211a16;
+    border-color: #8b624b;
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, .2),
+        inset 0 0 0 5px #30251f;
+}
+
+body.dark .form-group label {
+    color: #f0b58e;
+}
+
+body.dark .form-group input,
+body.dark .form-group select,
+body.dark .form-group textarea,
+body.dark .option-box {
+    background: #211a16;
+    color: #f8eee7;
+    border-color: #514034;
+}
+
+body.dark .form-group input:focus,
+body.dark .form-group select:focus,
+body.dark .form-group textarea:focus {
+    border-color: #d99b62;
+}
+
+body.dark .option-box:hover {
+    background: #3a2b22;
+    border-color: #d99b62;
+}
+
+body.dark .option-box i {
+    color: #f0b58e;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .order-container {
+        padding: 25px;
+    }
+
+    .order-heading h2 {
+        font-size: 24px;
+    }
+
+    .form-grid {
+        padding: 22px;
+        gap: 18px;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .order-hero {
+        min-height: 250px;
+        padding: 45px 15px;
+    }
+
+    .order-hero h1 {
+        font-size: 28px;
+    }
+
+    .order-hero p {
+        font-size: 14px;
+    }
+
+    .order-container {
+        width: 94%;
+        margin: 30px auto;
+        padding: 20px 15px;
+        border-radius: 15px;
+    }
+
+    .order-heading {
+        margin-bottom: 25px;
+    }
+
+    .order-heading h2 {
+        font-size: 22px;
+    }
+
+    .order-heading p {
+        font-size: 13px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+
+        padding: 16px;
+
+        border-radius: 14px;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .form-group label {
+        font-size: 13px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .delivery-options {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .option-box {
+        width: 100%;
+        min-width: 0;
+        padding: 13px;
+    }
+
+    .place-order-btn {
+        padding: 13px;
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .order-container {
+        width: 95%;
+        padding: 15px 12px;
+    }
+
+    .form-grid {
+        padding: 12px;
+        gap: 15px;
+    }
+
+    .order-hero h1 {
+        font-size: 24px;
+    }
+
+    .order-heading h2 {
+        font-size: 20px;
+    }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .place-order-btn,
+    .option-box,
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        transition: none;
+    }
+}

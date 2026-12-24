@@ -1,0 +1,703 @@
+
+/* =====================================
+   ARTICLE PAGE - GLOBAL
+===================================== */
+
+.article-page {
+    width: 100%;
+    max-width: 100%;
+    background: #fffaf5;
+    color: #49352b;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+.article-page * {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+}
+
+body {
+    overflow-x: clip;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 99999;
+    background: #fff;
+}
+
+.navbar {
+    position: relative;
+    width: 100%;
+}
+
+/* =====================================
+   ARTICLE HERO
+===================================== */
+
+.article-hero {
+    width: 100%;
+    min-height: 350px;
+    padding: 75px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #fff;
+
+    background:
+        linear-gradient(
+            rgba(45, 27, 18, .68),
+            rgba(45, 27, 18, .68)
+        ),
+        url("https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85")
+        center/cover no-repeat;
+}
+
+.article-hero-content {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+}
+
+.article-tag {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 8px 18px;
+
+    color: #fff;
+    background: rgba(217, 155, 98, .25);
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.article-hero h1 {
+    margin: 0 0 18px;
+
+    color: #fff;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.article-hero p {
+    max-width: 700px;
+    margin: auto;
+
+    color: #f8eee7;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* =====================================
+   ARTICLE WRAPPER
+===================================== */
+
+.article-wrap {
+    width: min(1100px, 92%);
+    margin: 65px auto;
+    padding: 0;
+}
+
+/* =====================================
+   MAIN ARTICLE IMAGE
+===================================== */
+
+.article-feature-image {
+    width: 100%;
+    height: 420px;
+
+    display: block;
+    margin-bottom: 35px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 22px;
+
+    box-shadow: 0 12px 30px rgba(73, 53, 43, .12);
+}
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.article-intro {
+    max-width: 950px;
+    margin: 0 auto 45px;
+    padding: 0 12px;
+
+    color: #806b5e;
+    font-size: 16px;
+    line-height: 2;
+    text-align: center;
+}
+
+/* =====================================
+   ARTICLE SECTION CARDS
+===================================== */
+
+.article-section {
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    gap: 35px;
+
+    margin-bottom: 30px;
+    padding: 25px;
+
+    background: #fff;
+
+    border: 1px solid #f0dfd1;
+    border-radius: 20px;
+
+    box-shadow: 0 7px 25px rgba(73, 53, 43, .06);
+
+    overflow: hidden;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.article-section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 13px 30px rgba(73, 53, 43, .11);
+}
+
+/* ALTERNATE IMAGE POSITION */
+
+.article-section:nth-of-type(even) {
+    flex-direction: row-reverse;
+}
+
+/* =====================================
+   ARTICLE IMAGE
+===================================== */
+
+.section-image {
+    width: 45%;
+    height: 280px;
+
+    flex-shrink: 0;
+    min-width: 0;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+    background: #f5ede5;
+}
+
+.section-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 15px;
+
+    transition: transform .5s ease;
+}
+
+.article-section:hover .section-image img {
+    transform: scale(1.05);
+}
+
+/* =====================================
+   ARTICLE TEXT
+===================================== */
+
+.section-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.section-content h2,
+.article-section h2 {
+    position: relative;
+
+    margin: 0 0 15px;
+    padding-bottom: 12px;
+
+    color: #a85f38;
+
+    font-size: clamp(21px, 2.5vw, 26px);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.section-content h2::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 48px;
+    height: 3px;
+
+    background: #d99b62;
+    border-radius: 10px;
+}
+
+.section-content p,
+.article-section p {
+    margin: 0;
+
+    color: #806b5e;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =====================================
+   SWEET CRUMBS TIP
+===================================== */
+
+.article-tip {
+    position: relative;
+
+    margin: 45px 0;
+    padding: 28px 30px;
+
+    background: #fff1e5;
+
+    border-left: 5px solid #a85f38;
+    border-radius: 14px;
+
+    box-shadow: 0 7px 22px rgba(73, 53, 43, .05);
+}
+
+.article-tip h3 {
+    margin: 0 0 12px;
+
+    color: #49352b;
+    font-size: 20px;
+}
+
+.article-tip h3 i {
+    margin-right: 8px;
+    color: #a85f38;
+}
+
+.article-tip p {
+    margin: 0;
+
+    color: #806b5e;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =====================================
+   CONCLUSION
+===================================== */
+
+.article-conclusion {
+    margin: 45px 0 20px;
+    padding: 45px 25px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        #fff1e5,
+        #fffaf5
+    );
+
+    border: 1px solid #f0dfd1;
+    border-radius: 20px;
+}
+
+.article-conclusion h2 {
+    margin: 0 0 15px;
+
+    color: #49352b;
+    font-size: 28px;
+}
+
+.article-conclusion p {
+    max-width: 650px;
+    margin: auto;
+
+    color: #806b5e;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =====================================
+   BACK TO BLOGS BUTTON
+===================================== */
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin-top: 25px;
+    padding: 13px 28px;
+
+    color: #fff;
+    background: #a85f38;
+
+    border: 2px solid #a85f38;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: .3s ease;
+}
+
+.back-btn:hover {
+    color: #a85f38;
+    background: transparent;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   DARK MODE
+===================================== */
+
+body.dark .article-page {
+    background: #211a16;
+    color: #f8eee7;
+}
+
+body.dark .article-section {
+    background: #30251f;
+    border-color: #514034;
+}
+
+body.dark .section-content h2,
+body.dark .article-section h2 {
+    color: #f0b58e;
+}
+
+body.dark .section-content h2::after {
+    background: #d99b62;
+}
+
+body.dark .section-content p,
+body.dark .article-section p,
+body.dark .article-intro {
+    color: #d4c1b4;
+}
+
+body.dark .section-image {
+    background: #3a2b22;
+}
+
+body.dark .article-tip {
+    background: #3a2b22;
+    border-left-color: #d99b62;
+}
+
+body.dark .article-tip h3 {
+    color: #f0b58e;
+}
+
+body.dark .article-tip p {
+    color: #d4c1b4;
+}
+
+body.dark .article-conclusion {
+    background: linear-gradient(
+        135deg,
+        #30251f,
+        #211a16
+    );
+    border-color: #514034;
+}
+
+body.dark .article-conclusion h2 {
+    color: #f0b58e;
+}
+
+body.dark .article-conclusion p {
+    color: #d4c1b4;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .article-hero {
+        min-height: 310px;
+    }
+
+    .article-wrap {
+        width: 94%;
+        margin: 45px auto;
+    }
+
+    .article-feature-image {
+        height: 340px;
+    }
+
+    .article-section {
+        gap: 22px;
+        padding: 20px;
+    }
+
+    .section-image {
+        width: 43%;
+        height: 245px;
+    }
+
+    .section-content h2,
+    .article-section h2 {
+        font-size: 20px;
+    }
+
+    .section-content p,
+    .article-section p {
+        font-size: 14px;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+   SIDE-BY-SIDE ARTICLE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    .article-hero {
+        min-height: 245px;
+        padding: 40px 5%;
+    }
+
+    .article-tag {
+        margin-bottom: 12px;
+        padding: 6px 13px;
+        font-size: 10px;
+    }
+
+    .article-hero h1 {
+        margin-bottom: 12px;
+        font-size: 25px;
+    }
+
+    .article-hero p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .article-wrap {
+        width: 94%;
+        margin: 30px auto;
+    }
+
+    .article-feature-image {
+        height: 210px;
+        margin-bottom: 25px;
+        border-radius: 15px;
+    }
+
+    .article-intro {
+        margin-bottom: 28px;
+        padding: 0 3px;
+        font-size: 13px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+    /* KEEP IMAGE AND TEXT SIDE BY SIDE */
+
+    .article-section,
+    .article-section:nth-of-type(even) {
+        width: 100%;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+        gap: 12px;
+
+        margin-bottom: 17px;
+        padding: 12px;
+
+        border-radius: 14px;
+    }
+
+    .article-section:hover {
+        transform: none;
+    }
+
+    /* IMAGE */
+
+    .section-image {
+        width: 40%;
+        height: 155px;
+        flex-shrink: 0;
+        border-radius: 10px;
+    }
+
+    .section-image img {
+        border-radius: 10px;
+    }
+
+    /* TEXT */
+
+    .section-content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .section-content h2,
+    .article-section h2 {
+        margin-bottom: 8px;
+        padding-bottom: 7px;
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .section-content h2::after {
+        width: 30px;
+        height: 2px;
+    }
+
+    .section-content p,
+    .article-section p {
+        font-size: 11px;
+        line-height: 1.65;
+    }
+
+    /* TIP */
+
+    .article-tip {
+        margin: 28px 0;
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    .article-tip h3 {
+        font-size: 16px;
+    }
+
+    .article-tip p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    /* CONCLUSION */
+
+    .article-conclusion {
+        margin: 28px 0 15px;
+        padding: 28px 15px;
+        border-radius: 15px;
+    }
+
+    .article-conclusion h2 {
+        font-size: 21px;
+    }
+
+    .article-conclusion p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .back-btn {
+        margin-top: 20px;
+        padding: 11px 20px;
+        font-size: 12px;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .article-hero {
+        min-height: 220px;
+        padding: 32px 4%;
+    }
+
+    .article-hero h1 {
+        font-size: 22px;
+    }
+
+    .article-wrap {
+        width: 95%;
+    }
+
+    .article-feature-image {
+        height: 175px;
+    }
+
+    .article-section,
+    .article-section:nth-of-type(even) {
+        gap: 8px;
+        padding: 9px;
+    }
+
+    .section-image {
+        width: 38%;
+        height: 135px;
+    }
+
+    .section-content h2,
+    .article-section h2 {
+        font-size: 12px;
+        margin-bottom: 6px;
+    }
+
+    .section-content p,
+    .article-section p {
+        font-size: 10px;
+        line-height: 1.55;
+    }
+
+    .article-tip {
+        padding: 14px;
+    }
+
+    .article-conclusion {
+        padding: 23px 12px;
+    }
+
+    .article-conclusion h2 {
+        font-size: 19px;
+    }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .article-section,
+    .section-image img,
+    .back-btn {
+        transition: none;
+    }
+}

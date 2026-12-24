@@ -1,0 +1,638 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Simple Tips For Perfect Cookies | Sweet Crumbs</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="common.css">
+
+<style>
+
+/* GLOBAL */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+body {
+    background: #fffaf5;
+}
+
+/* ARTICLE HERO */
+.article-hero {
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 45px 20px;
+    background: linear-gradient(
+        rgba(45, 25, 15, 0.65),
+        rgba(45, 25, 15, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85")
+    center/cover no-repeat;
+}
+
+.article-hero-content {
+    width: 100%;
+    max-width: 800px;
+}
+
+.article-tag {
+    color: #ffd6a5;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.article-hero h1 {
+    color: white;
+    font-size: clamp(28px, 4vw, 45px);
+    margin: 15px 0;
+}
+
+.article-hero p {
+    color: white;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* ARTICLE WRAPPER */
+.article-wrap {
+    width: 100%;
+    max-width: 1150px;
+    padding: 35px 20px;
+    margin: auto;
+}
+
+.article-feature-image {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+}
+
+.article-intro {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #66554b;
+    margin: 25px 0;
+}
+
+/* ARTICLE SECTIONS */
+.article-section {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 35px 0;
+    padding: 20px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    overflow: hidden;
+}
+
+/* ALTERNATE LAYOUT */
+.article-section:nth-of-type(even) {
+    flex-direction: row-reverse;
+}
+
+/* IMAGE */
+.section-image {
+    width: 48%;
+    min-width: 0;
+    height: 280px;
+    flex-shrink: 0;
+}
+
+.section-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    background: #f5ede5;
+    border-radius: 12px;
+}
+
+/* CONTENT */
+.section-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.section-content h2 {
+    color: #a45d3d;
+    font-size: clamp(20px, 2.5vw, 26px);
+    margin-bottom: 15px;
+}
+
+.section-content p {
+    color: #66554b;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* TIP */
+.article-tip {
+    padding: 25px;
+    margin: 35px 0;
+    background: #fff0d9;
+    border-left: 5px solid #b97845;
+    border-radius: 10px;
+}
+
+.article-tip h3 {
+    color: #98542f;
+    margin-bottom: 10px;
+}
+
+.article-tip p {
+    line-height: 1.8;
+}
+
+/* CONCLUSION */
+.article-conclusion {
+    text-align: center;
+    padding: 40px 20px;
+    background: #fff4e9;
+    border-radius: 15px;
+    margin-top: 35px;
+}
+
+.article-conclusion h2 {
+    color: #9b5638;
+}
+
+.article-conclusion p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.back-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #9b5638;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #66351f;
+}
+
+/* DARK MODE */
+body.dark-mode .article-section {
+    background: #30251f;
+}
+
+body.dark-mode .article-intro,
+body.dark-mode .section-content p {
+    color: #eee0d5;
+}
+
+body.dark-mode .section-content h2 {
+    color: #e8a77f;
+}
+
+body.dark-mode .article-conclusion {
+    background: #30251f;
+}
+
+body.dark-mode .article-conclusion p {
+    color: #eee0d5;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+
+    .article-wrap {
+        padding: 25px 15px;
+    }
+
+    .article-section,
+    .article-section:nth-of-type(even) {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .section-image {
+        width: 100%;
+        height: 250px;
+    }
+
+    .section-content {
+        width: 100%;
+    }
+
+    .article-feature-image {
+        height: 270px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+    .article-hero {
+        min-height: 250px;
+        padding: 30px 15px;
+    }
+
+    .article-hero p {
+        font-size: 14px;
+    }
+
+    .article-feature-image {
+        height: 210px;
+    }
+
+    .section-image {
+        height: 210px;
+    }
+
+    .section-content h2 {
+        font-size: 20px;
+    }
+
+    .section-content p {
+        font-size: 14px;
+    }
+
+    .article-intro {
+        font-size: 15px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<nav class="navbar">
+
+<a href="home.html" class="logo">
+    <div class="logo-icon">
+        <i class="fas fa-bread-slice"></i>
+    </div>
+
+    <div class="logo-text">
+        Sweet Crumbs
+        <small>BAKERY & CAKE SHOP</small>
+    </div>
+</a>
+
+<ul class="nav-links">
+    <li><a href="home.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="blogs.html" class="active">Blogs</a></li>
+    <li><a href="contacts.html">Contacts</a></li>
+</ul>
+
+<div class="header-actions">
+
+    <button class="icon-btn" id="themeBtn"
+    title="Dark Mode" aria-label="Toggle dark mode">
+        <i class="fas fa-sun"></i>
+    </button>
+
+    <button class="icon-btn" id="rtlBtn"
+    title="RTL Mode" aria-label="Toggle RTL layout">
+        <i class="fas fa-arrows-left-right"></i>
+    </button>
+
+    <a href="contacts.html" class="order-btn">
+        Order Now
+    </a>
+
+</div>
+
+</nav>
+</header>
+
+
+<main class="article-page">
+
+<!-- HERO -->
+<div class="article-hero">
+
+<div class="article-hero-content">
+
+<span class="article-tag">BAKING TIPS</span>
+
+<h1>Simple Tips For Perfect Cookies</h1>
+
+<p>
+Learn simple and useful tips to prepare
+crunchy, delicious and homemade cookies.
+</p>
+
+</div>
+</div>
+
+
+<div class="article-wrap">
+
+<!-- MAIN IMAGE -->
+<img class="article-feature-image"
+src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1200&q=85"
+alt="Chocolate chip cookies">
+
+
+<p class="article-intro">
+Freshly baked cookies are a wonderful treat for
+sharing with family and friends. With a few simple
+preparation tips, you can make delicious cookies
+at home.
+</p>
+
+
+
+<!-- SECTION 2 -->
+<section class="article-section">
+
+<div class="section-image">
+<img
+src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=85"
+alt="Measuring baking ingredients"
+loading="lazy">
+</div>
+
+<div class="section-content">
+
+<h2> Measure Ingredients Carefully</h2>
+
+<p>
+Accurate measurements are important for
+consistent baking results. Use measuring cups
+or a kitchen scale and follow the quantities
+mentioned in your recipe.
+</p>
+
+</div>
+</section>
+
+
+<!-- SECTION 3 -->
+<section class="article-section">
+
+<div class="section-image">
+<img
+src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=900&q=85"
+alt="Mixing cookie dough"
+loading="lazy">
+</div>
+
+<div class="section-content">
+
+<h2> Mix The Dough Properly</h2>
+
+<p>
+Mix butter and sugar until they become creamy.
+Add the remaining ingredients gradually.
+Avoid mixing the dough too much after adding
+flour. This helps create a better cookie texture.
+</p>
+
+</div>
+</section>
+
+
+<!-- SECTION 4 -->
+<section class="article-section">
+
+<div class="section-image">
+<img
+src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=900&q=85"
+alt="Cookie dough preparation"
+loading="lazy">
+</div>
+
+<div class="section-content">
+
+<h2> Allow The Dough To Rest</h2>
+
+<p>
+Some cookie recipes need chilling before baking.
+Follow the recipe instructions and allow the
+dough to rest when required. This can make the
+dough easier to handle and improve its texture.
+</p>
+
+</div>
+</section>
+
+
+<!-- SECTION 5 -->
+<section class="article-section">
+
+<div class="section-image">
+<img
+src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=900&q=85"
+alt="Freshly baked golden cookies"
+loading="lazy">
+</div>
+
+<div class="section-content">
+
+<h2> Watch The Baking Time</h2>
+
+<p>
+Preheat your oven before baking. Place cookies
+with enough space between them and check them
+near the end of the recommended baking time.
+Allow them to cool before serving.
+</p>
+
+</div>
+</section>
+
+
+<!-- TIP -->
+<div class="article-tip">
+
+<h3>
+<i class="fas fa-lightbulb"></i>
+Sweet Crumbs Tip
+</h3>
+
+<p>
+Use similar-sized dough portions so that
+all your cookies bake evenly.
+</p>
+
+</div>
+
+
+<!-- CONCLUSION -->
+<div class="article-conclusion">
+
+<h2>Enjoy Your Homemade Cookies!</h2>
+
+<p>
+Try these simple tips and enjoy preparing
+delicious cookies for your family and friends.
+</p>
+
+<a href="blogs.html" class="back-btn">
+<i class="fas fa-arrow-left"></i>
+Back to Blogs
+</a>
+
+</div>
+
+</div>
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-box">
+
+<div class="footer-logo">
+
+<div class="logo-icon">
+<i class="fas fa-bread-slice"></i>
+</div>
+
+<div class="logo-text">
+Sweet Crumbs
+<small>BAKERY & CAKE SHOP</small>
+</div>
+
+</div>
+
+<p>
+Sweet Crumbs brings happiness to every occasion
+with freshly baked cakes, pastries and delicious
+bakery products made with love.
+</p>
+
+<div class="social-links">
+
+<a href="#" aria-label="Facebook">
+<i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="#" aria-label="Instagram">
+<i class="fab fa-instagram"></i>
+</a>
+
+<a href="#" aria-label="Twitter">
+<i class="fab fa-twitter"></i>
+</a>
+
+<a href="#" aria-label="YouTube">
+<i class="fab fa-youtube"></i>
+</a>
+
+</div>
+</div>
+
+
+<div class="footer-box">
+
+<h3>Quick Links</h3>
+
+<ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="blogs.html">Blogs</a></li>
+<li><a href="contacts.html">Contact Us</a></li>
+</ul>
+
+</div>
+
+
+<div class="footer-box">
+
+<h3>Our Products</h3>
+
+<ul>
+<li><a href="products.html">Birthday Cakes</a></li>
+<li><a href="products.html">Pastries</a></li>
+<li><a href="products.html">Cookies</a></li>
+<li><a href="products.html">Fresh Breads</a></li>
+<li><a href="products.html">Cupcakes</a></li>
+</ul>
+
+</div>
+
+
+<div class="footer-box">
+
+<h3>Contact Information</h3>
+
+<div class="contact-item">
+<i class="fas fa-location-dot"></i>
+<p>Anantapur, Andhra Pradesh, India</p>
+</div>
+
+<div class="contact-item">
+<i class="fas fa-phone"></i>
+<p>+91 98765 43210</p>
+</div>
+
+<div class="contact-item">
+<i class="fas fa-envelope"></i>
+<p>sweetcrumbs@example.com</p>
+</div>
+
+<div class="contact-item">
+<i class="fas fa-clock"></i>
+<p>Mon - Sat: 9 AM - 8 PM</p>
+</div>
+
+<div class="contact-item">
+<i class="fas fa-clock"></i>
+<p>Sunday: 10 AM - 6 PM</p>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="footer-bottom">
+
+<p class="copyright">
+© 2026 Sweet Crumbs. All Rights Reserved.
+</p>
+
+<div class="footer-bottom-links">
+<a href="#">Terms & Conditions</a>
+<a href="#">Privacy Policy</a>
+</div>
+
+</div>
+
+</footer>
+
+
+<script src="common.js"></script>
+
+</body>
+</html>

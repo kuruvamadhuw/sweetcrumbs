@@ -1,0 +1,530 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>How To Enjoy Fresh Cream Pastries | Sweet Crumbs</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="article.css">
+
+    <style>
+    /* ARTICLE SECTIONS */
+
+    .article-section {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+        margin: 35px 0;
+        padding: 25px;
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+        overflow: hidden;
+    }
+
+    /* LEFT SIDE CONTENT */
+
+    .section-content {
+        width: 52%;
+        flex: 1;
+    }
+
+    .section-content h2 {
+        color: #a45d3d;
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+
+    .section-content p {
+        color: #66554b;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    /* RIGHT SIDE IMAGE */
+
+    .section-image {
+        width: 45%;
+        height: 260px;
+        flex-shrink: 0;
+    }
+
+    .section-image img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    /* DARK MODE */
+
+    body.dark-mode .article-section {
+        background: #30251f;
+    }
+
+    body.dark-mode .section-content h2 {
+        color: #e8a77f;
+    }
+
+    body.dark-mode .section-content p {
+        color: #eee0d5;
+    }
+
+    /* TABLET */
+
+    @media (max-width: 768px) {
+
+        .article-section {
+            flex-direction: column;
+            gap: 20px;
+            padding: 18px;
+        }
+
+        .section-content,
+        .section-image {
+            width: 100%;
+        }
+
+        .section-image {
+            height: 250px;
+        }
+
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 480px) {
+
+        .article-section {
+            padding: 15px;
+        }
+
+        .section-image {
+            height: 210px;
+        }
+
+        .section-content h2 {
+            font-size: 20px;
+        }
+
+        .section-content p {
+            font-size: 14px;
+        }
+
+    }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <nav class="navbar">
+
+        <a href="home.html" class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-bread-slice"></i>
+            </div>
+
+            <div class="logo-text">
+                Sweet Crumbs
+                <small>BAKERY & CAKE SHOP</small>
+            </div>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="blogs.html" class="active">Blogs</a></li>
+            <li><a href="contacts.html">Contacts</a></li>
+        </ul>
+
+        <div class="header-actions">
+
+            <button class="icon-btn" id="themeBtn"
+            title="Dark Mode" aria-label="Toggle dark mode">
+                <i class="fas fa-sun"></i>
+            </button>
+
+            <button class="icon-btn" id="rtlBtn"
+            title="RTL Mode" aria-label="Toggle RTL layout">
+                <i class="fas fa-arrows-left-right"></i>
+            </button>
+
+            <a href="contacts.html" class="order-btn">
+                Order Now
+            </a>
+
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- MAIN ARTICLE -->
+
+<main class="article-page">
+
+    <!-- HERO -->
+
+    <div class="article-hero">
+
+        <div class="article-hero-content">
+
+            <span class="article-tag">PASTRY GUIDE</span>
+
+            <h1>How To Enjoy Fresh Cream Pastries</h1>
+
+            <p>
+                Discover delicious ways to enjoy fresh cream pastries
+                on special occasions.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="article-wrap">
+
+        <!-- MAIN IMAGE -->
+
+        <img class="article-feature-image"
+        src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1200&q=85"
+        alt="Fresh cream dessert">
+
+
+        <!-- INTRO -->
+
+        <p class="article-intro">
+            Fresh cream pastries are soft, delicate desserts that
+            make everyday moments feel special. Their creamy layers
+            pair beautifully with fruit, chocolate and drinks.
+        </p>
+
+
+        <!-- SECTION 1 -->
+
+        <section class="article-section">
+
+            <div class="section-content">
+
+                <h2> Serve Them Chilled</h2>
+
+                <p>
+                    Fresh cream pastries are best enjoyed chilled.
+                    Keep them refrigerated until serving time and
+                    take out only the quantity you plan to enjoy.
+                </p>
+
+            </div>
+
+            <div class="section-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85"
+                alt="Chilled fresh cream pastry"
+                loading="lazy">
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 2 -->
+
+        <section class="article-section">
+
+            <div class="section-content">
+
+                <h2> Pair With Fresh Fruits</h2>
+
+                <p>
+                    Strawberries, mango, kiwi and other seasonal
+                    fruits can add refreshing flavour. Choose clean
+                    and fresh fruit to serve with your pastry.
+                </p>
+
+            </div>
+
+            <div class="section-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=900&q=85"
+                alt="Cream pastry with fresh fruits"
+                loading="lazy">
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 3 -->
+
+        <section class="article-section">
+
+            <div class="section-content">
+
+                <h2> Add Your Favourite Drink</h2>
+
+                <p>
+                    Enjoy a pastry with tea, coffee or milk.
+                    A simple drink can balance the sweetness
+                    and make your snack time more enjoyable.
+                </p>
+
+            </div>
+
+            <div class="section-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85"
+                alt="Coffee served with dessert"
+                loading="lazy">
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 4 -->
+
+        <section class="article-section">
+
+            <div class="section-content">
+
+                <h2> Present Them Beautifully</h2>
+
+                <p>
+                    Place pastries on a clean serving plate.
+                    A little fruit or a light chocolate decoration
+                    can make the presentation attractive.
+                </p>
+
+            </div>
+
+            <div class="section-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85"
+                alt="Beautifully presented cream cake"
+                loading="lazy">
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION 5 -->
+
+        <section class="article-section">
+
+            <div class="section-content">
+
+                <h2> Store Them Properly</h2>
+
+                <p>
+                    Fresh cream is perishable. Keep pastries
+                    refrigerated and follow the bakery's storage
+                    advice and use-by information.
+                </p>
+
+            </div>
+
+            <div class="section-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85"
+                alt="Fresh pastries ready to store"
+                loading="lazy">
+
+            </div>
+
+        </section>
+
+
+        <!-- TIP -->
+
+        <div class="article-tip">
+
+            <h3>
+                <i class="fas fa-lightbulb"></i>
+                Sweet Crumbs Tip
+            </h3>
+
+            <p>
+                Serve cream pastries cold and handle them gently
+                to keep their shape.
+            </p>
+
+        </div>
+
+
+        <!-- CONCLUSION -->
+
+        <div class="article-conclusion">
+
+            <h2>Enjoy Every Creamy Bite!</h2>
+
+            <p>
+                Choose your favourite pastry and make your
+                special moments sweeter.
+            </p>
+
+            <a href="blogs.html" class="back-btn">
+                <i class="fas fa-arrow-left"></i>
+                Back to Blogs
+            </a>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+
+            <div class="footer-logo">
+
+                <div class="logo-icon">
+                    <i class="fas fa-bread-slice"></i>
+                </div>
+
+                <div class="logo-text">
+                    Sweet Crumbs
+                    <small>BAKERY & CAKE SHOP</small>
+                </div>
+
+            </div>
+
+            <p>
+                Sweet Crumbs brings happiness to every occasion
+                with freshly baked cakes, pastries and delicious
+                bakery products made with love.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="contacts.html">Contact Us</a></li>
+            </ul>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>Our Products</h3>
+
+            <ul>
+                <li><a href="products.html">Birthday Cakes</a></li>
+                <li><a href="products.html">Pastries</a></li>
+                <li><a href="products.html">Cookies</a></li>
+                <li><a href="products.html">Fresh Breads</a></li>
+                <li><a href="products.html">Cupcakes</a></li>
+            </ul>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>Contact Information</h3>
+
+            <div class="contact-item">
+                <i class="fas fa-location-dot"></i>
+                <p>Anantapur, Andhra Pradesh, India</p>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <p>+91 98765 43210</p>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <p>sweetcrumbs@example.com</p>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <p>Mon - Sat: 9 AM - 8 PM</p>
+            </div>
+
+            <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <p>Sunday: 10 AM - 6 PM</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p class="copyright">
+            © 2026 Sweet Crumbs. All Rights Reserved.
+        </p>
+
+        <div class="footer-bottom-links">
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="common.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,532 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Why Fresh Bread Makes A Difference | Sweet Crumbs</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="article.css">
+
+    <style>
+    /* ARTICLE SECTIONS */
+
+    .article-section {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+        margin: 35px 0;
+        padding: 25px;
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+        overflow: hidden;
+    }
+
+    /* LEFT SIDE CONTENT */
+
+    .section-content {
+        width: 52%;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .section-content h2 {
+        color: #a45d3d;
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+
+    .section-content p {
+        color: #66554b;
+        font-size: 16px;
+        line-height: 1.9;
+    }
+
+    /* RIGHT SIDE IMAGE */
+
+    .section-image {
+        width: 45%;
+        height: 260px;
+        flex-shrink: 0;
+    }
+
+    .section-image img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    /* DARK MODE */
+
+    body.dark-mode .article-section {
+        background: #30251f;
+    }
+
+    body.dark-mode .section-content h2 {
+        color: #e8a77f;
+    }
+
+    body.dark-mode .section-content p {
+        color: #eee0d5;
+    }
+
+    /* TABLET */
+
+    @media (max-width: 768px) {
+
+        .article-section {
+            flex-direction: column;
+            gap: 20px;
+            padding: 18px;
+        }
+
+        .section-content,
+        .section-image {
+            width: 100%;
+        }
+
+        .section-image {
+            height: 250px;
+        }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 480px) {
+
+        .article-section {
+            padding: 15px;
+        }
+
+        .section-image {
+            height: 210px;
+        }
+
+        .section-content h2 {
+            font-size: 20px;
+        }
+
+        .section-content p {
+            font-size: 14px;
+        }
+    }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <nav class="navbar">
+
+            <a href="home.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-bread-slice"></i>
+                </div>
+
+                <div class="logo-text">
+                    Sweet Crumbs
+                    <small>BAKERY & CAKE SHOP</small>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="blogs.html" class="active">Blogs</a></li>
+                <li><a href="contacts.html">Contacts</a></li>
+            </ul>
+
+            <div class="header-actions">
+
+                <button class="icon-btn" id="themeBtn"
+                title="Dark Mode" aria-label="Toggle dark mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <button class="icon-btn" id="rtlBtn"
+                title="RTL Mode" aria-label="Toggle RTL layout">
+                    <i class="fas fa-arrows-left-right"></i>
+                </button>
+
+                <a href="contacts.html" class="order-btn">
+                    Order Now
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <!-- ARTICLE CONTENT -->
+
+    <main class="article-page">
+
+        <!-- HERO -->
+
+        <div class="article-hero">
+
+            <div class="article-hero-content">
+
+                <span class="article-tag">BAKERY GUIDE</span>
+
+                <h1>Why Fresh Bread Makes A Difference</h1>
+
+                <p>
+                    Discover what makes freshly baked bread
+                    a wonderful addition to everyday meals.
+                </p>
+
+            </div>
+        </div>
+
+
+        <div class="article-wrap">
+
+            <!-- MAIN IMAGE -->
+
+            <img class="article-feature-image"
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=85"
+            alt="Freshly baked bread">
+
+
+            <!-- INTRO -->
+
+            <p class="article-intro">
+                Fresh bread can make a simple meal feel comforting.
+                Its aroma, soft centre and crisp crust bring flavour
+                and texture to breakfast, lunch and dinner.
+            </p>
+
+
+            <!-- SECTION 1 -->
+
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>1. Enjoy The Fresh Aroma</h2>
+
+                    <p>
+                        The smell of freshly baked bread is one of its
+                        special qualities. It comes from the ingredients
+                        and baking process, creating a welcoming start
+                        to any meal.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=900&q=85"
+                    alt="Freshly baked bread"
+                    loading="lazy">
+
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 2 -->
+
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>2. Notice The Texture</h2>
+
+                    <p>
+                        Different breads offer different textures.
+                        Some have a crispy crust and soft centre,
+                        while others are soft throughout.
+                        Choose the style that suits your meal.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1534620808146-d33bb39128b2?auto=format&fit=crop&w=900&q=85"
+                    alt="Fresh bread texture"
+                    loading="lazy">
+
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 3 -->
+
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>3. Make Easy Breakfasts</h2>
+
+                    <p>
+                        Toast or serve fresh bread with butter,
+                        fruit, eggs or vegetables. A few simple
+                        additions can turn bread into a delicious
+                        breakfast.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=85"
+                    alt="Bread breakfast with eggs"
+                    loading="lazy">
+
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 4 -->
+
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>4. Create Delicious Sandwiches</h2>
+
+                    <p>
+                        Use fresh bread slices to prepare sandwiches
+                        with cheese, vegetables and your favourite
+                        fillings. Choose bread that holds the filling
+                        comfortably.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=85"
+                    alt="Fresh sandwich"
+                    loading="lazy">
+
+                </div>
+
+            </section>
+
+
+            <!-- SECTION 5 -->
+
+            <section class="article-section">
+
+                <div class="section-content">
+
+                    <h2>5. Store Bread Correctly</h2>
+
+                    <p>
+                        Keep bread in a clean, dry and covered
+                        container. Follow the bakery's storage
+                        instructions. You can also freeze extra
+                        bread if you need to keep it longer.
+                    </p>
+
+                </div>
+
+                <div class="section-image">
+
+                    <img
+                    src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=900&q=85"
+                    alt="Bread stored properly"
+                    loading="lazy">
+
+                </div>
+
+            </section>
+
+
+            <!-- TIP -->
+
+            <div class="article-tip">
+
+                <h3>
+                    <i class="fas fa-lightbulb"></i>
+                    Sweet Crumbs Tip
+                </h3>
+
+                <p>
+                    Choose a bread style that matches how
+                    you plan to serve it.
+                </p>
+
+            </div>
+
+
+            <!-- CONCLUSION -->
+
+            <div class="article-conclusion">
+
+                <h2>Enjoy Freshness In Every Bite!</h2>
+
+                <p>
+                    Fresh bread is a simple and delicious
+                    addition to everyday meals.
+                </p>
+
+                <a href="blogs.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Blogs
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="footer-box">
+
+                <div class="footer-logo">
+
+                    <div class="logo-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+
+                    <div class="logo-text">
+                        Sweet Crumbs
+                        <small>BAKERY & CAKE SHOP</small>
+                    </div>
+
+                </div>
+
+                <p>
+                    Sweet Crumbs brings happiness to every occasion
+                    with freshly baked cakes, pastries and delicious
+                    bakery products made with love.
+                </p>
+
+                <div class="social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contacts.html">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Our Products</h3>
+
+                <ul>
+                    <li><a href="products.html">Birthday Cakes</a></li>
+                    <li><a href="products.html">Pastries</a></li>
+                    <li><a href="products.html">Cookies</a></li>
+                    <li><a href="products.html">Fresh Breads</a></li>
+                    <li><a href="products.html">Cupcakes</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-box">
+
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <p>Anantapur, Andhra Pradesh, India</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>sweetcrumbs@example.com</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Mon - Sat: 9 AM - 8 PM</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Sunday: 10 AM - 6 PM</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p class="copyright">
+                © 2026 Sweet Crumbs. All Rights Reserved.
+            </p>
+
+            <div class="footer-bottom-links">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="common.js"></script>
+
+</body>
+</html>

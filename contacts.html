@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacts | Sweet Crumbs</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="common.css">
+
+    <!-- Contacts CSS -->
+    <link rel="stylesheet" href="contacts.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <a href="home.html" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-bread-slice"></i>
+                </div>
+                <div class="logo-text">
+                    Sweet Crumbs
+                    <small>BAKERY & CAKE SHOP</small>
+                </div>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="contacts.html" class="active">Contacts</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <button class="icon-btn" id="themeBtn"
+                title="Dark Mode" aria-label="Toggle dark mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <button class="icon-btn" id="rtlBtn"
+                title="RTL Mode" aria-label="Toggle RTL layout">
+                    <i class="fas fa-arrows-left-right"></i>
+                </button>
+
+                <a href="contacts.html" class="order-btn">Order Now</a>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- SECTION 1: CONTACT HERO -->
+        <section class="contact-hero">
+            <div class="contact-hero-content">
+                <span class="section-tag">WE WOULD LOVE TO HEAR FROM YOU</span>
+                <h1>Let's Talk About Something Sweet</h1>
+                <p>
+                    Have a question or planning a special celebration?
+                    Get in touch with our Sweet Crumbs team.
+                </p>
+                <a href="#contact-form" class="contact-btn">
+                    Contact Us
+                </a>
+            </div>
+        </section>
+
+
+        <!-- SECTION 2: CONTACT INFORMATION -->
+        <section class="contact-information section-padding">
+
+            <div class="section-heading">
+                <span class="section-tag">GET IN TOUCH</span>
+                <h2>We Are Here For You</h2>
+                <p>
+                    Reach out to us for orders, enquiries and
+                    information about our bakery products.
+                </p>
+            </div>
+
+            <div class="contact-info-grid">
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-location-dot"></i>
+                    </div>
+                    <h3>Our Location</h3>
+                    <p>Anantapur, Andhra Pradesh, India</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>sweetcrumbs@example.com</p>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Opening Hours</h3>
+                    <p>Mon - Sat: 9 AM - 8 PM</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 3: CONTACT FORM -->
+        <section class="contact-form-section section-padding" id="contact-form">
+
+            <div class="contact-form-container">
+
+                <div class="contact-form-content">
+                    <span class="section-tag">SEND US A MESSAGE</span>
+                    <h2>We'd Love To Hear From You</h2>
+
+                    <p>
+                        Send us your questions, suggestions or order
+                        enquiries. Fill in the form and our team can
+                        get back to you.
+                    </p>
+
+                    <div class="form-contact-detail">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+
+                    <div class="form-contact-detail">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>sweetcrumbs@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="form-contact-detail">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <h4>Visit Our Bakery</h4>
+                            <p>Anantapur, Andhra Pradesh, India</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <form class="contact-form" id="contactForm">
+
+                    <h3>Send A Message</h3>
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name"
+                        placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                        placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject"
+                        placeholder="Enter message subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5"
+                        placeholder="Write your message here..."
+                        required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <p id="formMessage" class="form-message"
+                    aria-live="polite"></p>
+
+                </form>
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 4: OUR SERVICES -->
+        <section class="contact-services section-padding">
+
+            <div class="section-heading">
+                <span class="section-tag">HOW CAN WE HELP?</span>
+                <h2>Our Customer Services</h2>
+                <p>
+                    We are happy to help you make every occasion special.
+                </p>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-cake-candles"></i>
+                    </div>
+                    <h3>Custom Cake Orders</h3>
+                    <p>
+                        Get cakes prepared for birthdays,
+                        anniversaries and special celebrations.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Special Occasions</h3>
+                    <p>
+                        Find delicious bakery treats for parties
+                        and memorable family moments.
+                    </p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Order Enquiries</h3>
+                    <p>
+                        Contact us to ask about product availability
+                        and order arrangements.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 5: LOCATION AND HOURS -->
+        <section class="location-section section-padding">
+
+            <div class="location-container">
+
+                <div class="location-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85"
+                    alt="Beautiful bakery interior">
+                </div>
+
+                <div class="location-content">
+                    <span class="section-tag">VISIT SWEET CRUMBS</span>
+                    <h2>Come And Visit Our Bakery</h2>
+
+                    <p>
+                        We would love to welcome you to Sweet Crumbs.
+                        Visit us and explore our delicious bakery
+                        collection.
+                    </p>
+
+                    <h3>Opening Hours</h3>
+
+                    <div class="hours-row">
+                        <span>Monday - Saturday</span>
+                        <strong>9:00 AM - 8:00 PM</strong>
+                    </div>
+
+                    <div class="hours-row">
+                        <span>Sunday</span>
+                        <strong>10:00 AM - 6:00 PM</strong>
+                    </div>
+
+                    <div class="hours-row">
+                        <span>Location</span>
+                        <strong>Anantapur, AP</strong>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Anantapur%2C%20Andhra%20Pradesh%2C%20India"
+                    target="_blank" rel="noopener noreferrer"
+                    class="contact-btn">
+                        <i class="fas fa-map-marker-alt"></i>
+                        View Location
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SECTION 6: CTA -->
+        <section class="contact-cta">
+            <div class="contact-cta-content">
+                <span class="section-tag">MAKE EVERY MOMENT SWEETER</span>
+                <h2>Let's Create Something Delicious Together</h2>
+                <p>
+                    Explore our freshly baked collection and find
+                    something special for your next celebration.
+                </p>
+                <a href="products.html" class="contact-btn">
+                    Explore Our Products
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <div class="logo-text">
+                        Sweet Crumbs
+                        <small>BAKERY & CAKE SHOP</small>
+                    </div>
+                </div>
+
+                <p>
+                    Sweet Crumbs brings happiness to every occasion
+                    with freshly baked cakes, pastries and delicious
+                    bakery products made with love.
+                </p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contacts.html">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Our Products</h3>
+                <ul>
+                    <li><a href="products.html">Birthday Cakes</a></li>
+                    <li><a href="products.html">Pastries</a></li>
+                    <li><a href="products.html">Cookies</a></li>
+                    <li><a href="products.html">Fresh Breads</a></li>
+                    <li><a href="products.html">Cupcakes</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Information</h3>
+
+                <div class="contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <p>Anantapur, Andhra Pradesh, India</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+91 98765 43210</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>sweetcrumbs@example.com</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Mon - Sat: 9 AM - 8 PM</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>Sunday: 10 AM - 6 PM</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">
+                © 2026 Sweet Crumbs. All Rights Reserved.
+            </p>
+
+            <div class="footer-bottom-links">
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="common.js"></script>
+    <script src="contacts.js"></script>
+
+</body>
+</html>
